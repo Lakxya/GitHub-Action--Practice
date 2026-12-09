@@ -10,7 +10,7 @@ jobs:
         run: echo "clone the codeee"
 
   build:
-    needs: code
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: docker build
@@ -18,7 +18,7 @@ jobs:
 
 
   test:
-    needs: build
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: testing code
