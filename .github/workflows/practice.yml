@@ -1,0 +1,29 @@
+name: worrkkk
+on:
+  workflow_dispatch:
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone code
+        run: echo "clone the codeee"
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: docker build
+        run: echo "docker building"
+
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: testing code
+        run: echo "tested code"
+
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy
+        run: echo "deploying"
