@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Frontend App</title>
+  <style>
+    /* 1. CSS: Styling and Layout */
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 300px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      color: #333;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      color: #666;
+      margin-bottom: 1.5rem;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 2. HTML: Page Structure -->
+  <div class="card">
+    <h1>Click Counter</h1>
+    <p>Button clicked <strong id="count">0</strong> times</p>
+    <button id="btn">Click Me</button>
+  </div>
+
+  <script>
+    // 3. JavaScript: Interactivity
+    let count = 0;
+    const button = document.getElementById("btn");
+    const display = document.getElementById("count");
+
+    button.addEventListener("click", () => {
+      count++;
+      display.textContent = count;
+    });
+  </script>
+
+</body>
+</html>
