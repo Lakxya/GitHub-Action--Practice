@@ -1,6 +1,7 @@
 # Goal: build the imagee for frontend and push to docker hub
 name: CI
 on:
+  workflow_dispatch: 
   push:
     branches: [master]
 
